@@ -1,0 +1,39 @@
+{
+  "name": "codesensei",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Learning-optimized AI coding assistant that builds skills, not dependency",
+  "main": "dist/index.js",
+  "bin": {
+    "sensei": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/cli.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "ai",
+    "coding",
+    "learning",
+    "junior-developer",
+    "skill-formation",
+    "education"
+  ],
+  "author": "Lumen @ LumenAire Labs",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "openai": "^4.77.0",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "inquirer": "^12.0.0",
+    "conf": "^13.0.1",
+    "marked": "^15.0.4",
+    "marked-terminal": "^7.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
